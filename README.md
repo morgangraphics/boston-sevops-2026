@@ -6,6 +6,9 @@ This project is an accompaniment to the talk of the same title.
 
 [![Two AI Reviewers Walk Into a Pull Request and the Feedback Loop That Keeps A.I. From @$#%& Up Your Codebase](https://img.youtube.com/vi/GrkdQkpyJkQ/0.jpg)](https://youtube.com)
 
+### Slide Deck
+[View the PDF](./devops-days-2026.pdf)
+
 ### C+P Prompt
 ```txt
 Use Claude Sonnet and ChatGPT 3.5 Codex to review the following PR <PR # HERE>
